@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 116" width="100%" role="img" aria-label="Animated ASCII Mineiro Cheese and Hello World">
+  <style>
+    .mono {
+      font-family: ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+    }
+    .chz { font-size: 11px; font-weight: 700; }
+    .code { font-size: 14px; }
+    .sub { font-size: 12px; }
+    .sp { opacity: 0; animation: sparkAnim 1.8s steps(1, end) infinite; }
+    .s0 { animation-delay: 0s; }
+    .s1 { animation-delay: -1.35s; }
+    .s2 { animation-delay: -0.9s; }
+    .s3 { animation-delay: -0.45s; }
+    @keyframes sparkAnim {
+      0% { opacity: 1; }
+      25% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    .hw { opacity: 0; animation: hwCycle 12.5s ease-in-out infinite; }
+    .h0 { animation-delay: 0s; }
+    .h1 { animation-delay: -10s; }
+    .h2 { animation-delay: -7.5s; }
+    .h3 { animation-delay: -5s; }
+    .h4 { animation-delay: -2.5s; }
+    @keyframes hwCycle {
+      0% { opacity: 0; transform: translateY(4px); }
+      3% { opacity: 1; transform: translateY(0px); }
+      17% { opacity: 1; transform: translateY(0px); }
+      20% { opacity: 0; transform: translateY(-4px); }
+      100% { opacity: 0; }
+    }
+  </style>
+
+  <rect x="4" y="4" width="912" height="108" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Animated Sparkles above Mineiro Cheese -->
+  <g fill="#d97706" class="mono chz">
+    <g class="sp s0"><text x="30" y="25" xml:space="preserve">      *    ·    +  </text></g>
+    <g class="sp s1"><text x="30" y="25" xml:space="preserve">    ·    +    *    </text></g>
+    <g class="sp s2"><text x="30" y="25" xml:space="preserve">      +    *    ·  </text></g>
+    <g class="sp s3"><text x="30" y="25" xml:space="preserve">    *    ·    +    </text></g>
+  </g>
+
+  <!-- ASCII Canastra Cheese Wedge -->
+  <g fill="#d97706" class="mono chz">
+    <text x="26" y="40" xml:space="preserve">       _.-----._</text>
+    <text x="26" y="53" xml:space="preserve">     .'  o   .  '.</text>
+    <text x="26" y="66" xml:space="preserve">   .'____.___O____'.</text>
+    <text x="26" y="79" xml:space="preserve">   |  O    .    o  |</text>
+    <text x="26" y="92" fill="#b45309" xml:space="preserve">   '---------------'</text>
+  </g>
+
+  <line x1="184" y1="22" x2="184" y2="94" stroke="#cbd5e1" stroke-width="1"/>
+
+  <!-- Tribute Header -->
+  <text x="208" y="42" fill="#475569" class="mono sub">Never forget where every journey begins — fueled by good code &amp; Mineiro cheese:</text>
+
+  <!-- Cycling Multi-language Hello World -->
+  <g class="mono code">
+    <g class="hw h0">
+      <rect x="208" y="56" width="68" height="26" rx="5" fill="#e2e8f0"/>
+      <text x="242" y="74" text-anchor="middle" fill="#b45309" font-size="12" font-weight="700">C++</text>
+      <text x="290" y="74" xml:space="preserve"><tspan fill="#7c3aed">std</tspan><tspan fill="#1e293b">::</tspan><tspan fill="#0284c7">cout</tspan><tspan fill="#1e293b"> &lt;&lt; </tspan><tspan fill="#059669">"Hello, World!"</tspan><tspan fill="#1e293b"> &lt;&lt; </tspan><tspan fill="#7c3aed">std</tspan><tspan fill="#1e293b">::endl;</tspan></text>
+    </g>
+    <g class="hw h1">
+      <rect x="208" y="56" width="68" height="26" rx="5" fill="#e2e8f0"/>
+      <text x="242" y="74" text-anchor="middle" fill="#b45309" font-size="12" font-weight="700">Python</text>
+      <text x="290" y="74" xml:space="preserve"><tspan fill="#0284c7">print</tspan><tspan fill="#1e293b">(</tspan><tspan fill="#059669">"Hello, World!"</tspan><tspan fill="#1e293b">)</tspan></text>
+    </g>
+    <g class="hw h2">
+      <rect x="208" y="56" width="68" height="26" rx="5" fill="#e2e8f0"/>
+      <text x="242" y="74" text-anchor="middle" fill="#b45309" font-size="12" font-weight="700">TS / JS</text>
+      <text x="290" y="74" xml:space="preserve"><tspan fill="#7c3aed">console</tspan><tspan fill="#1e293b">.</tspan><tspan fill="#0284c7">log</tspan><tspan fill="#1e293b">(</tspan><tspan fill="#059669">"Hello, World!"</tspan><tspan fill="#1e293b">);</tspan></text>
+    </g>
+    <g class="hw h3">
+      <rect x="208" y="56" width="68" height="26" rx="5" fill="#e2e8f0"/>
+      <text x="242" y="74" text-anchor="middle" fill="#b45309" font-size="12" font-weight="700">Java</text>
+      <text x="290" y="74" xml:space="preserve"><tspan fill="#7c3aed">System</tspan><tspan fill="#1e293b">.out.</tspan><tspan fill="#0284c7">println</tspan><tspan fill="#1e293b">(</tspan><tspan fill="#059669">"Hello, World!"</tspan><tspan fill="#1e293b">);</tspan></text>
+    </g>
+    <g class="hw h4">
+      <rect x="208" y="56" width="68" height="26" rx="5" fill="#e2e8f0"/>
+      <text x="242" y="74" text-anchor="middle" fill="#b45309" font-size="12" font-weight="700">C</text>
+      <text x="290" y="74" xml:space="preserve"><tspan fill="#0284c7">printf</tspan><tspan fill="#1e293b">(</tspan><tspan fill="#059669">"Hello, World!\n"</tspan><tspan fill="#1e293b">);</tspan></text>
+    </g>
+  </g>
+</svg>
